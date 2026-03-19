@@ -1,0 +1,27 @@
+{
+  "THRESHOLD": 0.9719,
+  "block_threshold_new": 87.91,
+  "block_threshold_existing": 87.91,
+  "flag_threshold_new": 58.38,
+  "flag_threshold_existing": 58.38,
+  "NEW_USER_THRESHOLD": 3,
+  "feature_columns": [
+    "Amount",
+    "Payment_currency",
+    "Received_currency",
+    "Sender_bank_location",
+    "Receiver_bank_location",
+    "Payment_type",
+    "Transaction_hour",
+    "Txn_count_1h",
+    "Cross_border",
+    "Geo_pair",
+    "High_risk_destination",
+    "User_txn_account",
+    "User_type",
+    "User_avg_amount",
+    "Amount_deviation",
+    "Pair_transaction_count"
+  ],
+  "user_avg_amount_median": 7869.664
+}
